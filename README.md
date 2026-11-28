@@ -2,10 +2,7 @@
 
 I'm a Trainee Android Developer focused on modern Kotlin stack and clean architecture.
 
+Currently learning Jetpack Compose. Planning to learn Hilt and Ktor next.
+
 #### 🛠 Tech Stack & Skills
-<p align="left">
-  <img src="./kotlin.svg" alt="Kotlin" width="45" height="45" />
-  <img src="./android.svg" alt="Android" width="45" height="45" />
-  <img src="./java.svg" alt="Java" width="45" height="45" />
-  <img src="./git.svg" alt="Git" width="45" height="45" />
-</p>
+![My Skills](https://skillicons.dev/icons?i=kotlin,androidstudio,git,java)
