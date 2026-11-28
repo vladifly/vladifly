@@ -4,9 +4,8 @@ I'm a Trainee Android Developer focused on modern Kotlin stack and clean archite
 
 #### 🛠 Tech Stack & Skills
 <p align="left">
-  <img src="https://githubusercontent.com" alt="Kotlin" width="45" height="45" />
-  <img src="https://githubusercontent.com" alt="Android" width="45" height="45" />
-  <img src="https://githubusercontent.com" alt="Jetpack Compose" width="45" height="45" />
-  <img src="https://githubusercontent.com" alt="Java" width="45" height="45" />
-  <img src="https://githubusercontent.com" alt="Git" width="45" height="45" />
+  <img src="./kotlin.svg" alt="Kotlin" width="45" height="45" />
+  <img src="./android.svg" alt="Android" width="45" height="45" />
+  <img src="./java.svg" alt="Java" width="45" height="45" />
+  <img src="./git.svg" alt="Git" width="45" height="45" />
 </p>
