@@ -3,8 +3,10 @@
 I'm a Trainee Android Developer focused on modern Kotlin stack and clean architecture.
 
 #### 🛠 Tech Stack & Skills
-![Kotlin](https://shields.io)
-![Android](https://shields.io)
-![Jetpack Compose](https://shields.io)
-![Java](https://shields.io)
-![Git](https://shields.io)
+<p align="left">
+  <img src="https://githubusercontent.com" alt="Kotlin" width="45" height="45" />
+  <img src="https://githubusercontent.com" alt="Android" width="45" height="45" />
+  <img src="https://githubusercontent.com" alt="Jetpack Compose" width="45" height="45" />
+  <img src="https://githubusercontent.com" alt="Java" width="45" height="45" />
+  <img src="https://githubusercontent.com" alt="Git" width="45" height="45" />
+</p>
