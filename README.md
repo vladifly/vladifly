@@ -1,4 +1,4 @@
-## Hi there👋! I'm Vlad, 13 y.o.
+## Hi there👋! I am Vlad, 13 y.o.
 
 I'm a Trainee Android Developer focused on modern Kotlin stack and clean architecture.
 
