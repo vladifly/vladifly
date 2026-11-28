@@ -1,9 +1,6 @@
-## Hi there 👋
+## Hi there👋! I'm Vlad, 13 y.o.
 
-<!--
-### Hi there, I'm Vlad, 13 y.o.
-
-Trainee Android Developer focused on modern Kotlin stack and clean architecture.
+I'm a Trainee Android Developer focused on modern Kotlin stack and clean architecture.
 
 #### 🛠 Tech Stack & Skills
 ![Kotlin](https://shields.io)
